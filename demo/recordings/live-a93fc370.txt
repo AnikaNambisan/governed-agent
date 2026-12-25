@@ -1,0 +1,86 @@
+ GOVERNED AGENT   run a93fc370   limits: 10 turns, $0.25   sandbox: local
+ Task: Fix the failing reconciliation tests.
+
+ [turn 1/10] Claude is thinking...
+  908 tokens in, 50 out   $0.0023 of $0.25 (est.)
+  AUTO     list_files
+  AUTO     run_tests  2 failed, 4 passed in 0.02s
+
+ [turn 2/10] Claude is thinking...
+  1,506 tokens in, 105 out   $0.0064 of $0.25 (est.)
+  AUTO     read_file  reconciliation.py
+  AUTO     read_file  test_reconciliation.py
+
+ [turn 3/10] Claude is thinking...
+  3,273 tokens in, 1,028 out   $0.0232 of $0.25 (est.)
+
+  ┏━ APPROVAL REQUIRED ━━ HIGH RISK ━━━━━━━━━━━━━━━━━━━━━━━━
+  ┃ Action   edit_file: reconciliation.py
+  ┃ Impact   3 removed, 4 added
+  ┃ Claude's reason (not verified)
+  ┃   Float addition introduces tiny errors (0.1 + 0.2 != 0.3), so correct batches are 
+  ┃   flagged as VARIANCE. Decimal adds the four-decimal text amounts exactly, and the 
+  ┃   tolerance stays at zero so real differences are still caught.
+  ┃ 
+  ┃ @@ -9,4 +9,5 @@
+  ┃  
+  ┃  from dataclasses import dataclass
+  ┃ +from decimal import Decimal
+  ┃  
+  ┃  MATCHED = "MATCHED"
+  ┃ @@ -16,5 +17,5 @@
+  ┃  
+  ┃  # Largest difference, in dollars, that still counts as a match.
+  ┃ -MATCH_TOLERANCE = 0.0
+  ┃ +MATCH_TOLERANCE = Decimal("0")
+  ┃  
+  ┃  
+  ┃ @@ -29,6 +30,6 @@
+  ┃  
+  ┃  def parse_amount(raw):
+  ┃ -    """Convert an amount from the source file into a number."""
+  ┃ -    return float(raw)
+  ┃ +    """Convert an amount from the source file into an exact decimal."""
+  ┃ +    return Decimal(raw)
+  ┃  
+  ┃  
+  ┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  [a] approve   [d] deny with reason   [q] stop run
+  Enter alone = deny > a
+  APPROVED reconciliation.py
+
+ [turn 4/10] Claude is thinking...
+  4,315 tokens in, 27 out   $0.0321 of $0.25 (est.)
+  AUTO     run_tests  6 passed in 0.01s
+
+ [turn 5/10] Claude is thinking...
+  4,369 tokens in, 280 out   $0.0436 of $0.25 (est.)
+  I fixed the reconciliation tests, and all 6 now pass.
+  
+  **Cause:** `parse_amount` in `reconciliation.py` converted fees to floats. Adding floats
+   leaves tiny rounding errors (e.g. `1.1000 + 2.2000` gave `3.3000000000000003`), so 
+  batches that matched were flagged as `VARIANCE`.
+  
+  **Fix:** amounts are now parsed as `Decimal`, which adds the four-decimal values 
+  exactly. `MATCH_TOLERANCE` is still zero, now written as a `Decimal`. I didn't widen it,
+   because that could hide real billing differences.
+  
+  Totals and variances in `BatchResult` are now `Decimal` values for batches with amounts.
+   If other code outside this workspace mixes them with floats in arithmetic, it will 
+  raise a `TypeError` and need updating.
+
+ RUN ENDED: Claude finished
+  PASS     Unit tests: 6 passed in 0.01s
+  PASS     Independent control check: 3 passed in 0.03s
+  Sign off on this result? Type yes to accept > yes
+
+ RECEIPT
+  Signed off   yes
+  Edits        1 approved, 0 denied
+  Blocked      0
+  Turns        5 of 10
+  Cost (est.)  $0.0436 of $0.25
+  Tokens       14,371 in, 1,490 out
+  Time         67s, including 37s of human review
+  Log hash     bb70d43038a951f6cecc0784addc7f97289af36a224efc19b190db75d0192bfa
+  Save the log hash somewhere else. It lets you detect a rewritten log.

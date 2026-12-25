@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 809 666" role="img" aria-label="Live run">
+<style>
+text{font:14px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#d7dde5;white-space:pre}
+.b{font-weight:700}.d{fill:#8b96a5}.r{fill:#ff8f87}.g{fill:#7ddb8f}.y{fill:#f2c55c}.c{fill:#7cc7f5}
+.t{fill:#aeb8c4;font-size:13px}
+.scroll{transform:translateY(-1045px);animation:scroll 24.54s step-end infinite}
+@keyframes scroll{0.003%{transform:translateY(0px)}1.105%{transform:translateY(0px)}4.230%{transform:translateY(0px)}5.780%{transform:translateY(0px)}6.660%{transform:translateY(0px)}11.167%{transform:translateY(0px)}11.778%{transform:translateY(0px)}24.006%{transform:translateY(-323px)}36.233%{transform:translateY(-361px)}37.286%{transform:translateY(-399px)}40.221%{transform:translateY(-418px)}42.000%{transform:translateY(-437px)}42.975%{transform:translateY(-475px)}52.052%{transform:translateY(-779px)}53.608%{transform:translateY(-798px)}55.167%{transform:translateY(-817px)}67.394%{transform:translateY(-1045px)}100%{transform:translateY(-1045px)}}
+@keyframes f0{0%{opacity:0}0.003%,100%{opacity:1}}.f0{animation:f0 24.54s step-end infinite}@keyframes f1{0%{opacity:0}1.105%,100%{opacity:1}}.f1{animation:f1 24.54s step-end infinite}@keyframes f2{0%{opacity:0}4.230%,100%{opacity:1}}.f2{animation:f2 24.54s step-end infinite}@keyframes f3{0%{opacity:0}5.780%,100%{opacity:1}}.f3{animation:f3 24.54s step-end infinite}@keyframes f4{0%{opacity:0}6.660%,100%{opacity:1}}.f4{animation:f4 24.54s step-end infinite}@keyframes f5{0%{opacity:0}11.167%,100%{opacity:1}}.f5{animation:f5 24.54s step-end infinite}@keyframes f6{0%{opacity:0}11.778%,100%{opacity:1}}.f6{animation:f6 24.54s step-end infinite}@keyframes f7{0%{opacity:0}24.006%,100%{opacity:1}}.f7{animation:f7 24.54s step-end infinite}@keyframes f8{0%{opacity:0}36.233%,100%{opacity:1}}.f8{animation:f8 24.54s step-end infinite}@keyframes f9{0%{opacity:0}37.286%,100%{opacity:1}}.f9{animation:f9 24.54s step-end infinite}@keyframes f10{0%{opacity:0}40.221%,100%{opacity:1}}.f10{animation:f10 24.54s step-end infinite}@keyframes f11{0%{opacity:0}42.000%,100%{opacity:1}}.f11{animation:f11 24.54s step-end infinite}@keyframes f12{0%{opacity:0}42.975%,100%{opacity:1}}.f12{animation:f12 24.54s step-end infinite}@keyframes f13{0%{opacity:0}52.052%,100%{opacity:1}}.f13{animation:f13 24.54s step-end infinite}@keyframes f14{0%{opacity:0}53.608%,100%{opacity:1}}.f14{animation:f14 24.54s step-end infinite}@keyframes f15{0%{opacity:0}55.167%,100%{opacity:1}}.f15{animation:f15 24.54s step-end infinite}@keyframes f16{0%{opacity:0}67.394%,100%{opacity:1}}.f16{animation:f16 24.54s step-end infinite}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="100%" height="100%" rx="10" fill="#12161c"/>
+<text class="t" x="18" y="24">Live run</text>
+<line x1="0" x2="100%" y1="35" y2="35" stroke="#2a323d"/>
+<clipPath id="v"><rect x="0" y="40" width="100%" height="612"/></clipPath>
+<g clip-path="url(#v)"><g class="scroll">
+<text class="f0 b" x="26.4" y="54" textLength="604.8">GOVERNED AGENT   run a93fc370   limits: 10 turns, $0.25   sandbox: local</text>
+<text class="f0 " x="26.4" y="73" textLength="361.2">Task: Fix the failing reconciliation tests.</text>
+<text class="f1 d" x="26.4" y="111" textLength="277.2">[turn 1/10] Claude is thinking...</text>
+<text class="f2 d" x="34.8" y="130" textLength="394.8">908 tokens in, 50 out   $0.0023 of $0.25 (est.)</text>
+<text class="f2 g b" x="34.8" y="149" textLength="33.6">AUTO</text>
+<text class="f2 " x="110.4" y="149" textLength="84.0">list_files</text>
+<text class="f3 g b" x="34.8" y="168" textLength="33.6">AUTO</text>
+<text class="f3 " x="110.4" y="168" textLength="319.2">run_tests  2 failed, 4 passed in 0.02s</text>
+<text class="f4 d" x="26.4" y="206" textLength="277.2">[turn 2/10] Claude is thinking...</text>
+<text class="f5 d" x="34.8" y="225" textLength="420.0">1,506 tokens in, 105 out   $0.0064 of $0.25 (est.)</text>
+<text class="f5 g b" x="34.8" y="244" textLength="33.6">AUTO</text>
+<text class="f5 " x="110.4" y="244" textLength="235.2">read_file  reconciliation.py</text>
+<text class="f5 g b" x="34.8" y="263" textLength="33.6">AUTO</text>
+<text class="f5 " x="110.4" y="263" textLength="277.2">read_file  test_reconciliation.py</text>
+<text class="f6 d" x="26.4" y="301" textLength="277.2">[turn 3/10] Claude is thinking...</text>
+<text class="f7 d" x="34.8" y="320" textLength="436.8">3,273 tokens in, 1,028 out   $0.0232 of $0.25 (est.)</text>
+<text class="f7 y b" x="34.8" y="358" textLength="487.2">┏━ APPROVAL REQUIRED ━━ HIGH RISK ━━━━━━━━━━━━━━━━━━━━━━━━</text>
+<text class="f7 y" x="34.8" y="377" textLength="8.4">┃</text>
+<text class="f7 b" x="51.6" y="377" textLength="310.8">Action   edit_file: reconciliation.py</text>
+<text class="f7 y" x="34.8" y="396" textLength="8.4">┃</text>
+<text class="f7 " x="51.6" y="396" textLength="226.8">Impact   3 removed, 4 added</text>
+<text class="f7 y" x="34.8" y="415" textLength="8.4">┃</text>
+<text class="f7 " x="51.6" y="415" textLength="252.0">Claude&#x27;s reason (not verified)</text>
+<text class="f7 y" x="34.8" y="434" textLength="8.4">┃</text>
+<text class="f7 " x="68.4" y="434" textLength="672.0">Float addition introduces tiny errors (0.1 + 0.2 != 0.3), so correct batches are</text>
+<text class="f7 y" x="34.8" y="453" textLength="8.4">┃</text>
+<text class="f7 " x="68.4" y="453" textLength="672.0">flagged as VARIANCE. Decimal adds the four-decimal text amounts exactly, and the</text>
+<text class="f7 y" x="34.8" y="472" textLength="8.4">┃</text>
+<text class="f7 " x="68.4" y="472" textLength="512.4">tolerance stays at zero so real differences are still caught.</text>
+<text class="f7 y" x="34.8" y="491" textLength="8.4">┃</text>
+<text class="f7 y" x="34.8" y="510" textLength="8.4">┃</text>
+<text class="f7 c" x="51.6" y="510" textLength="126.0">@@ -9,4 +9,5 @@</text>
+<text class="f7 y" x="34.8" y="529" textLength="8.4">┃</text>
+<text class="f7 y" x="34.8" y="548" textLength="8.4">┃</text>
+<text class="f7 " x="60.0" y="548" textLength="277.2">from dataclasses import dataclass</text>
+<text class="f7 y" x="34.8" y="567" textLength="8.4">┃</text>
+<text class="f7 g" x="51.6" y="567" textLength="235.2">+from decimal import Decimal</text>
+<text class="f7 y" x="34.8" y="586" textLength="8.4">┃</text>
+<text class="f7 y" x="34.8" y="605" textLength="8.4">┃</text>
+<text class="f7 " x="60.0" y="605" textLength="159.6">MATCHED = &quot;MATCHED&quot;</text>
+<text class="f7 y" x="34.8" y="624" textLength="8.4">┃</text>
+<text class="f7 c" x="51.6" y="624" textLength="142.8">@@ -16,5 +17,5 @@</text>
+<text class="f7 y" x="34.8" y="643" textLength="8.4">┃</text>
+<text class="f7 y" x="34.8" y="662" textLength="8.4">┃</text>
+<text class="f7 " x="60.0" y="662" textLength="529.2"># Largest difference, in dollars, that still counts as a match.</text>
+<text class="f7 y" x="34.8" y="681" textLength="8.4">┃</text>
+<text class="f7 r" x="51.6" y="681" textLength="184.8">-MATCH_TOLERANCE = 0.0</text>
+<text class="f7 y" x="34.8" y="700" textLength="8.4">┃</text>
+<text class="f7 g" x="51.6" y="700" textLength="260.4">+MATCH_TOLERANCE = Decimal(&quot;0&quot;)</text>
+<text class="f7 y" x="34.8" y="719" textLength="8.4">┃</text>
+<text class="f7 y" x="34.8" y="738" textLength="8.4">┃</text>
+<text class="f7 y" x="34.8" y="757" textLength="8.4">┃</text>
+<text class="f7 c" x="51.6" y="757" textLength="142.8">@@ -29,6 +30,6 @@</text>
+<text class="f7 y" x="34.8" y="776" textLength="8.4">┃</text>
+<text class="f7 y" x="34.8" y="795" textLength="8.4">┃</text>
+<text class="f7 " x="60.0" y="795" textLength="184.8">def parse_amount(raw):</text>
+<text class="f7 y" x="34.8" y="814" textLength="8.4">┃</text>
+<text class="f7 r" x="51.6" y="814" textLength="537.6">-    &quot;&quot;&quot;Convert an amount from the source file into a number.&quot;&quot;&quot;</text>
+<text class="f7 y" x="34.8" y="833" textLength="8.4">┃</text>
+<text class="f7 r" x="51.6" y="833" textLength="184.8">-    return float(raw)</text>
+<text class="f7 y" x="34.8" y="852" textLength="8.4">┃</text>
+<text class="f7 g" x="51.6" y="852" textLength="604.8">+    &quot;&quot;&quot;Convert an amount from the source file into an exact decimal.&quot;&quot;&quot;</text>
+<text class="f7 y" x="34.8" y="871" textLength="8.4">┃</text>
+<text class="f7 g" x="51.6" y="871" textLength="201.6">+    return Decimal(raw)</text>
+<text class="f7 y" x="34.8" y="890" textLength="8.4">┃</text>
+<text class="f7 y" x="34.8" y="909" textLength="8.4">┃</text>
+<text class="f7 y" x="34.8" y="928" textLength="487.2">┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━</text>
+<text class="f7 " x="34.8" y="947" textLength="411.6">[a] approve   [d] deny with reason   [q] stop run</text>
+<text class="f7 " x="34.8" y="966" textLength="168.0">Enter alone = deny &gt;</text>
+<text class="f8 " x="211.2" y="966" textLength="8.4">a</text>
+<text class="f8 g b" x="34.8" y="985" textLength="67.2">APPROVED</text>
+<text class="f8 " x="110.4" y="985" textLength="142.8">reconciliation.py</text>
+<text class="f9 d" x="26.4" y="1023" textLength="277.2">[turn 4/10] Claude is thinking...</text>
+<text class="f10 d" x="34.8" y="1042" textLength="411.6">4,315 tokens in, 27 out   $0.0321 of $0.25 (est.)</text>
+<text class="f11 g b" x="34.8" y="1061" textLength="33.6">AUTO</text>
+<text class="f11 " x="110.4" y="1061" textLength="235.2">run_tests  6 passed in 0.01s</text>
+<text class="f12 d" x="26.4" y="1099" textLength="277.2">[turn 5/10] Claude is thinking...</text>
+<text class="f13 d" x="34.8" y="1118" textLength="420.0">4,369 tokens in, 280 out   $0.0436 of $0.25 (est.)</text>
+<text class="f13 " x="34.8" y="1137" textLength="445.2">I fixed the reconciliation tests, and all 6 now pass.</text>
+<text class="f13 " x="34.8" y="1175" textLength="739.2">**Cause:** `parse_amount` in `reconciliation.py` converted fees to floats. Adding floats</text>
+<text class="f13 " x="43.2" y="1194" textLength="688.8">leaves tiny rounding errors (e.g. `1.1000 + 2.2000` gave `3.3000000000000003`), so</text>
+<text class="f13 " x="34.8" y="1213" textLength="403.2">batches that matched were flagged as `VARIANCE`.</text>
+<text class="f13 " x="34.8" y="1251" textLength="672.0">**Fix:** amounts are now parsed as `Decimal`, which adds the four-decimal values</text>
+<text class="f13 " x="34.8" y="1270" textLength="739.2">exactly. `MATCH_TOLERANCE` is still zero, now written as a `Decimal`. I didn&#x27;t widen it,</text>
+<text class="f13 " x="43.2" y="1289" textLength="411.6">because that could hide real billing differences.</text>
+<text class="f13 " x="34.8" y="1327" textLength="739.2">Totals and variances in `BatchResult` are now `Decimal` values for batches with amounts.</text>
+<text class="f13 " x="43.2" y="1346" textLength="688.8">If other code outside this workspace mixes them with floats in arithmetic, it will</text>
+<text class="f13 " x="34.8" y="1365" textLength="319.2">raise a `TypeError` and need updating.</text>
+<text class="f13 b" x="26.4" y="1403" textLength="218.4">RUN ENDED: Claude finished</text>
+<text class="f14 g b" x="34.8" y="1422" textLength="33.6">PASS</text>
+<text class="f14 " x="110.4" y="1422" textLength="243.6">Unit tests: 6 passed in 0.01s</text>
+<text class="f15 g b" x="34.8" y="1441" textLength="33.6">PASS</text>
+<text class="f15 " x="110.4" y="1441" textLength="369.6">Independent control check: 3 passed in 0.03s</text>
+<text class="f15 " x="34.8" y="1460" textLength="378.0">Sign off on this result? Type yes to accept &gt;</text>
+<text class="f16 " x="421.2" y="1460" textLength="25.2">yes</text>
+<text class="f16 b" x="26.4" y="1498" textLength="58.8">RECEIPT</text>
+<text class="f16 " x="34.8" y="1517" textLength="134.4">Signed off   yes</text>
+<text class="f16 " x="34.8" y="1536" textLength="277.2">Edits        1 approved, 0 denied</text>
+<text class="f16 " x="34.8" y="1555" textLength="117.6">Blocked      0</text>
+<text class="f16 " x="34.8" y="1574" textLength="168.0">Turns        5 of 10</text>
+<text class="f16 " x="34.8" y="1593" textLength="243.6">Cost (est.)  $0.0436 of $0.25</text>
+<text class="f16 " x="34.8" y="1612" textLength="277.2">Tokens       14,371 in, 1,490 out</text>
+<text class="f16 " x="34.8" y="1631" textLength="394.8">Time         67s, including 37s of human review</text>
+<text class="f16 " x="34.8" y="1650" textLength="646.8">Log hash     bb70d43038a951f6cecc0784addc7f97289af36a224efc19b190db75d0192bfa</text>
+<text class="f16 d" x="34.8" y="1669" textLength="579.6">Save the log hash somewhere else. It lets you detect a rewritten log.</text>
+</g></g>
+</svg>
